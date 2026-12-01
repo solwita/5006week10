@@ -1,0 +1,27 @@
+{
+  "name": "5006week10",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/solwita/5006week10.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/solwita/5006week10/issues"
+  },
+  "homepage": "https://github.com/solwita/5006week10#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mongo": "^0.1.0",
+    "mongoose": "^9.13.1"
+  }
+}
